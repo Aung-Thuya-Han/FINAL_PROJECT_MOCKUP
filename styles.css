@@ -1,0 +1,102 @@
+/* GENERAL LAYOUT */
+body {
+    font-family: Arial;
+    background: #f2f2f2;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+.screen {
+    margin-top: 80px;
+}
+
+#game-screen {
+    padding: 20px;
+}
+
+.hidden {
+    display: none !important;
+}
+
+#buy-energy-btn {
+    background: #83c17b;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+#buy-energy-btn:hover {
+    background: #72ad69;
+}
+
+
+/* GRID */
+#grid {
+    display: grid;
+    grid-template-columns: repeat(5, 80px);
+    gap: 15px;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.place {
+    width: 80px;
+    height: 80px;
+    background: #dcdcdc;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.current {
+    background: #f7b48c;
+}
+
+/* STATUS BAR */
+#status-bar {
+    background: #d4c79f;
+    padding: 15px;
+    font-size: 18px;
+}
+
+/* POPUP OVERLAY (FIXED VERSION) */
+#popup {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.4);
+
+    /* Start hidden and non-blocking */
+    display: none;
+    pointer-events: none;
+
+    /* Show content in the center when active */
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+/* When popup is made visible (by removing .hidden) */
+#popup:not(.hidden) {
+    display: flex;        /* Now flex activates */
+    pointer-events: auto; /* Only now it receives clicks */
+}
+
+/* POPUP BOX */
+#popup-content {
+    background: white;
+    padding: 20px;
+    width: 300px;
+    border-radius: 6px;
+    text-align: center;
+}

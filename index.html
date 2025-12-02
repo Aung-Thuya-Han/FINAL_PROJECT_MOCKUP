@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Bike In Town</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div id="start-screen" class="screen">
+    <h1>Bike In Town</h1>
+    <p>Enter your name:</p>
+    <input id="player-name" type="text" placeholder="Your name..." />
+    <button id="start-btn">Start</button>
+</div>
+
+<div id="game-screen" class="hidden">
+
+    <div id="grid"></div>
+
+    <button id="buy-energy-btn">Buy Energy</button>
+
+    <div id="status-bar">
+        <span id="energy">Energy: 0</span>
+        <span id="money">Money: 0</span>
+        <span id="location">Location: Home</span>
+    </div>
+</div>
+
+<div id="popup" class="hidden">
+    <div id="popup-content"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

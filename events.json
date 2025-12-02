@@ -1,0 +1,7 @@
+[
+  { "place_id": 2, "event": "Found $10", "money_change": 10, "energy_change": 0, "is_key": false },
+  { "place_id": 3, "event": "Found $20", "money_change": 20, "energy_change": 0, "is_key": false },
+  { "place_id": 4, "event": "Found Energy Drinks", "money_change": 0, "energy_change": 20, "is_key": false },
+  { "place_id": 5, "event": "Bully steals half your money", "is_bully": true },
+  { "place_id": 11, "event": "You found the hidden key!", "is_key": true }
+]

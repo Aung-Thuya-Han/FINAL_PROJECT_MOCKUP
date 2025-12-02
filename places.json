@@ -1,0 +1,7 @@
+[
+  { "id": 1, "name": "Home", "x": 5, "y": 5 },
+  { "id": 2, "name": "Park", "x": 2, "y": 3 },
+  { "id": 3, "name": "Mall", "x": 8, "y": 7 },
+  { "id": 4, "name": "School", "x": 10, "y": 2 },
+  { "id": 11, "name": "Cafe", "x": 9, "y": 9 }
+]
